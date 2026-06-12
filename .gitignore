@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Build output
+classes/
+bin/
+out/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Backups
+lib_eclipse_backup/
